@@ -11,7 +11,7 @@ prime_divisors =[2, 3, 65147, 74058212732561358302231226437062788676166966415465
 
 test_element = 2
 
-while True:
+while element < subgroup_n:
     for divisor in prime_divisors:
         exp_elem = raise_pow(test_element, subgroup_n // divisor)
         if exp_elem == 1:
